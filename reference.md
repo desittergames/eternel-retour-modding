@@ -16,7 +16,7 @@ A key marked **(required)** has no default: leave it out and the file won't load
 | `trigger (item hooks)` | `KILL` · `HIT` · `CRIT` · `HURT` |
 | `effect (item hooks)` | `EXPLODE` · `ARC` · `SCRIPT` · `CHAIN` · `NOVA` |
 | `delivery (attacks)` | `MELEE` · `HITSCAN` · `PROJECTILE` · `GROUND` |
-| `stat (item effects)` | `MOVE_SPEED` · `MAX_HEALTH` · `MAGNET` · `XP_GAIN` · `DAMAGE` · `ATTACK_SPEED` · `CRIT_CHANCE` · `CRIT_DAMAGE` · `REGEN` · `AREA` · `ARMOR` · `PIERCE` · `MULTISHOT` · `OMNIVAMP` · `BURN` · `BLEED` · `ORBITER` · `TURRETS` · `WELL_DAMAGE` · `SKILL_POWER` · `SKILL_SIZE` · `SKILL_HASTE` · `SKILL_DURATION` · `KNOCKBACK` · `BURN_POWER` · `DASH_CHARGES` · `LUCK` · `REFIRE` · `IGNITE_DOUBLE` · `AREA_MAX_HP` · `AREA_ECHO` · `WARD` · `WARD_HASTE` · `WARD_BURST` · `DASH_FREE` · `KILL_HASTE` · `STREAK_MOVE` · `STREAK_HASTE` |
+| `stat (item effects)` | `MOVE_SPEED` · `MAX_HEALTH` · `MAGNET` · `XP_GAIN` · `DAMAGE` · `ATTACK_SPEED` · `CRIT_CHANCE` · `CRIT_DAMAGE` · `REGEN` · `AREA` · `ARMOR` · `PIERCE` · `MULTISHOT` · `OMNIVAMP` · `BURN` · `BLEED` · `ORBITER` · `TURRETS` · `WELL_DAMAGE` · `SKILL_POWER` · `SKILL_SIZE` · `SKILL_HASTE` · `SKILL_DURATION` · `KNOCKBACK` · `BURN_POWER` · `DASH_CHARGES` · `LUCK` · `REFIRE` · `IGNITE_DOUBLE` · `AREA_MAX_HP` · `AREA_ECHO` · `WARD` · `WARD_HASTE` · `WARD_BURST` · `DASH_FREE` · `KILL_HASTE` · `STREAK_MOVE` · `STREAK_HASTE` · `MINE_CLUSTER` |
 | `type` (spawn `area`) | `ringAroundPlayer` · `fixedPoint` · `rect` · `band` |
 | `kind` (wave `events`) | `pack` · `surge` |
 
