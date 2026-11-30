@@ -13,10 +13,10 @@ A key marked **(required)** has no default: leave it out and the file won't load
 |---|---|
 | `behavior` | `CHASER` · `KITER` · `ORBITER` |
 | `action (boss phases)` | `RING` · `RING_AT_PLAYER` · `FAN` · `RADIAL` · `TWIN_GUNS` · `ADDS` |
-| `trigger (item hooks)` | `KILL` · `HIT` · `CRIT` |
-| `effect (item hooks)` | `EXPLODE` · `ARC` · `SCRIPT` |
+| `trigger (item hooks)` | `KILL` · `HIT` · `CRIT` · `HURT` |
+| `effect (item hooks)` | `EXPLODE` · `ARC` · `SCRIPT` · `CHAIN` · `NOVA` |
 | `delivery (attacks)` | `MELEE` · `HITSCAN` · `PROJECTILE` · `GROUND` |
-| `stat (item effects)` | `MOVE_SPEED` · `MAX_HEALTH` · `MAGNET` · `XP_GAIN` · `DAMAGE` · `ATTACK_SPEED` · `CRIT_CHANCE` · `CRIT_DAMAGE` · `REGEN` · `AREA` · `ARMOR` · `PIERCE` · `MULTISHOT` · `OMNIVAMP` · `BURN` · `BLEED` · `ORBITER` · `TURRETS` · `WELL_DAMAGE` · `SKILL_POWER` · `SKILL_SIZE` · `SKILL_HASTE` · `SKILL_DURATION` · `KNOCKBACK` · `BURN_POWER` · `DASH_CHARGES` · `LUCK` |
+| `stat (item effects)` | `MOVE_SPEED` · `MAX_HEALTH` · `MAGNET` · `XP_GAIN` · `DAMAGE` · `ATTACK_SPEED` · `CRIT_CHANCE` · `CRIT_DAMAGE` · `REGEN` · `AREA` · `ARMOR` · `PIERCE` · `MULTISHOT` · `OMNIVAMP` · `BURN` · `BLEED` · `ORBITER` · `TURRETS` · `WELL_DAMAGE` · `SKILL_POWER` · `SKILL_SIZE` · `SKILL_HASTE` · `SKILL_DURATION` · `KNOCKBACK` · `BURN_POWER` · `DASH_CHARGES` · `LUCK` · `REFIRE` · `IGNITE_DOUBLE` · `AREA_MAX_HP` · `AREA_ECHO` · `WARD` · `WARD_HASTE` · `WARD_BURST` · `DASH_FREE` · `KILL_HASTE` · `STREAK_MOVE` · `STREAK_HASTE` |
 | `type` (spawn `area`) | `ringAroundPlayer` · `fixedPoint` · `rect` · `band` |
 | `kind` (wave `events`) | `pack` · `surge` |
 
@@ -363,6 +363,7 @@ Authoring `phases` replaces the boss's built-in script entirely.
 | `payloads` | `list` | `[]` |
 | `live` | `list` | `[]` |
 | `turretType` | `text` | `""` |
+| `rules` | `list` | `[]` |
 | `artefact` | `true / false` | `false` |
 | `tokenCost` | `whole number` | `0` |
 | `prereqs` | `list` | `[]` |
@@ -397,6 +398,7 @@ With `effect: SCRIPT`, `script` names a Lua function as `"<mod folder>:<function
 | `perSecond` | `number` | — |
 | `powerExponent` | `number` | — |
 | `chance` | `number` | — |
+| `jumps` | `whole number` | — |
 
 ## heroes.yaml
 
