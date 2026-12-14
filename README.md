@@ -111,6 +111,7 @@ mods/my-mod/
     heroes.yaml            heroes, starting items
     biomes.yaml            which creeps spawn where
     animations.yaml        sprite sheets and clips
+    story.yaml             memory scenes and flashbacks, dialogue exchanges
     campaign.yaml, level.yaml, sfx.yaml, …
   assets/                  your own files, mirroring the game's asset tree
     stranded/sprites/creep/my_creep.png
@@ -314,7 +315,22 @@ don't all fire on the same beat — that's the difference between a pattern and 
 
 ### Names and descriptions
 
-`i18n/strings.xml` — merged into the game's text by key, so you only supply your own:
+Write them in the entry itself, English in its own fields and French in its `fr:` map — the same way the game's
+own configs do:
+
+```yaml
+items:
+  my_item:
+    name: "Shock Line"
+    desc: "Slain foes erupt in a line of blasts"
+    fr: { name: "Ligne de choc", desc: "Les ennemis abattus éclatent en une ligne d'explosions" }
+```
+
+Items take `name`, `desc`, `prompt` and `lore`; skills and heroes `name` and `desc`; creeps `name`, `bossName` and
+`lore`; Seams and Strains `name` and `desc`; achievements `label` and `desc`; campaign nodes `name` and `beat`.
+
+Or `i18n/strings.xml` — merged into the game's text by key, so you only supply your own. A key there wins over the
+config text, yours or the game's, so a mod can also rename the game's own content:
 
 ```xml
 <resources>
@@ -423,7 +439,7 @@ evidence that survives — put one in early.
 | A hero lost its starting item | You used `startItems:` (replaces) instead of `startItems+:` (appends) |
 | A `KITER` charges you | Its attack has `chargeSpeed` — give it a ranged attack |
 | Boss phase does nothing | Projectile actions with no `projectileAttack` on the boss |
-| Your item has no name | No `i18n/strings.xml` entry for `item.<id>.name` |
+| Your item has no name | No `name:` in its `items.yaml` entry (or `item.<id>.name` in `i18n/strings.xml`) |
 | Two mods fight | Load order — the lower one wins. Reorder them |
 
 ---

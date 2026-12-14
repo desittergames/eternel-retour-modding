@@ -11,7 +11,7 @@ A key marked **(required)** has no default: leave it out and the file won't load
 
 | setting | values |
 |---|---|
-| `behavior` | `CHASER` · `KITER` · `ORBITER` |
+| `behavior` | `CHASER` · `KITER` · `ORBITER` · `FLEER` |
 | `action (boss phases)` | `RING` · `RING_AT_PLAYER` · `FAN` · `RADIAL` · `TWIN_GUNS` · `ADDS` |
 | `trigger (item hooks)` | `KILL` · `HIT` · `CRIT` · `HURT` |
 | `effect (item hooks)` | `EXPLODE` · `ARC` · `SCRIPT` · `CHAIN` · `NOVA` |
@@ -55,9 +55,14 @@ One entry per creep. A **new** id adds a creep; an existing one changes it.
 | `pokeChance` | `number` | `0.0` |
 | `maxConcurrentCharges` | `whole number` | `0` |
 | `eliteOf` | `text` | `""` |
+| `fleeFor` | `duration, e.g. "1500ms" / "2s"` | `18s` |
 | `eliteTier` | `whole number` | `0` |
 | `codex` | `true / false` | `true` |
 | `codexStep` | `whole number` | `0` |
+| `name` | `text` | `""` |
+| `bossName` | `text` | `""` |
+| `lore` | `text` | `""` |
+| `fr` | `map` | `{}` |
 
 ### `creeps.<id>.attacks[]`
 
@@ -349,6 +354,8 @@ Authoring `phases` replaces the boss's built-in script entirely.
 | `itemShop` | `ItemShopDef` | `ItemShopDef(levels=[2], from=2, every=2)` |
 | `draftMomentum` | `number` | `1.0` |
 | `draftOptions` | `whole number` | `3` |
+| `laneLean` | `number` | `1.0` |
+| `openerShop` | `true / false` | `false` |
 
 ## items.yaml
 
@@ -375,7 +382,14 @@ Authoring `phases` replaces the boss's built-in script entirely.
 | `tagWeights` | `map` | `{}` |
 | `heroes` | `list` | `[]` |
 | `passive` | `true / false` | `false` |
+| `lane` | `text` | `""` |
+| `opens` | `list` | `[]` |
 | `demo` | `true / false` | `false` |
+| `name` | `text` | `""` |
+| `desc` | `text` | `""` |
+| `prompt` | `text` | `""` |
+| `lore` | `text` | `""` |
+| `fr` | `map` | `{}` |
 
 ### `items.<id>.effects[]`
 
@@ -423,6 +437,9 @@ Use `startItems+` (with the `+`) to ADD starting items rather than replace them.
 | `tagWeights` | `map` | `{}` |
 | `deny` | `list` | `[]` |
 | `id` | `text` | `""` |
+| `name` | `text` | `""` |
+| `desc` | `text` | `""` |
+| `fr` | `map` | `{}` |
 
 ## biomes.yaml
 
